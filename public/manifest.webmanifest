@@ -1,0 +1,13 @@
+{
+  "name": "Tingla — jonli radio",
+  "short_name": "Tingla",
+  "description": "51 ta jonli radio stansiya, reklamasiz. Qidiruv, sevimlilar va uyqu taymeri.",
+  "lang": "uz",
+  "start_url": "/tingla/",
+  "display": "standalone",
+  "background_color": "#060b18",
+  "theme_color": "#060b18",
+  "icons": [
+    { "src": "/tingla/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
